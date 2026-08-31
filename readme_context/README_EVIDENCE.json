@@ -1,0 +1,1556 @@
+{
+  "metadata": {
+    "repository": "target",
+    "generated_at": "2026-08-31T01:09:40.773571",
+    "analyzer": "readme3",
+    "version": "2.0-evidence-first",
+    "file_count": 164
+  },
+  "policy": {
+    "purpose": "Repository evidence extraction for documentation generation.",
+    "important_rule": "Signals do not automatically represent confirmed product capabilities."
+  },
+  "files": [
+    {
+      "path": "censo_2017_personas.Rmd",
+      "name": "censo_2017_personas.Rmd",
+      "ext": ".rmd",
+      "language": "Other",
+      "size": 33829,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "constructo_codigo.JPG",
+      "name": "constructo_codigo.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 58364,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "censo.Rmd",
+      "name": "censo.Rmd",
+      "ext": ".rmd",
+      "language": "Other",
+      "size": 780,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tabla_TIPO_HOGAR.xlsx",
+      "name": "tabla_TIPO_HOGAR.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 7504,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "censo_2017_hogares.html",
+      "name": "censo_2017_hogares.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 1506606,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "tabla_P17.xlsx",
+      "name": "tabla_P17.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 790687,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": ".gitignore",
+      "name": ".gitignore",
+      "ext": "",
+      "language": "Other",
+      "size": 128,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tabla_TIPO_OPERATIVO_df.txt",
+      "name": "tabla_TIPO_OPERATIVO_df.txt",
+      "ext": ".txt",
+      "language": "Text",
+      "size": 3423635,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "primer-analisis.Rmd",
+      "name": "primer-analisis.Rmd",
+      "ext": ".rmd",
+      "language": "Other",
+      "size": 2733,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "x_sub_1000.rds",
+      "name": "x_sub_1000.rds",
+      "ext": ".rds",
+      "language": "Other",
+      "size": 16251,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "x_003.xlsx",
+      "name": "x_003.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 6728,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "sintaxiscargaspss_identificacióngeográfica.rar",
+      "name": "sintaxiscargaspss_identificacióngeográfica.rar",
+      "ext": ".rar",
+      "language": "Other",
+      "size": 3960,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tabla.txt",
+      "name": "tabla.txt",
+      "ext": ".txt",
+      "language": "Text",
+      "size": 10966375,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "lectura_etiquetas.Rmd",
+      "name": "lectura_etiquetas.Rmd",
+      "ext": ".rmd",
+      "language": "Other",
+      "size": 268,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "censo_2017_viviendas.html",
+      "name": "censo_2017_viviendas.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 3298786,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "primer analisis.Rmd",
+      "name": "primer analisis.Rmd",
+      "ext": ".rmd",
+      "language": "Other",
+      "size": 2751,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tabla_TIPO_OPERATIVO.xlsx",
+      "name": "tabla_TIPO_OPERATIVO.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 6377,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "README.md",
+      "name": "README.md",
+      "ext": ".md",
+      "language": "Markdown",
+      "size": 52,
+      "text": true,
+      "important": true
+    },
+    {
+      "path": "censo_2017_viviendas.Rmd",
+      "name": "censo_2017_viviendas.Rmd",
+      "ext": ".rmd",
+      "language": "Other",
+      "size": 14584,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "censo_2017_personas.html",
+      "name": "censo_2017_personas.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 13521479,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "tabla.xlsx",
+      "name": "tabla.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1219858,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "casen_2017_c.rds",
+      "name": "casen_2017_c.rds",
+      "ext": ".rds",
+      "language": "Other",
+      "size": 38561561,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "sintaxiscargaspss_manzanaentidad.rar",
+      "name": "sintaxiscargaspss_manzanaentidad.rar",
+      "ext": ".rar",
+      "language": "Other",
+      "size": 673,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "censo_2017_hogares.Rmd",
+      "name": "censo_2017_hogares.Rmd",
+      "ext": ".rmd",
+      "language": "Other",
+      "size": 7383,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "lecturasspss.JPG",
+      "name": "lecturasspss.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 61582,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "Censo_2017_chile.jpg",
+      "name": "Censo_2017_chile.jpg",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 6923,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "segundoanalisis.Rmd",
+      "name": "segundoanalisis.Rmd",
+      "ext": ".rmd",
+      "language": "Other",
+      "size": 30681,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "segundoanalisis.html",
+      "name": "segundoanalisis.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 4208628,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "censo.html",
+      "name": "censo.html",
+      "ext": ".html",
+      "language": "HTML",
+      "size": 820946,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "SintaxisCargaSPSS_Microdatos/Microdato_Censo2017-Hogares.sps",
+      "name": "Microdato_Censo2017-Hogares.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 1344,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "SintaxisCargaSPSS_Microdatos/Microdato_Censo2017-Personas.sps",
+      "name": "Microdato_Censo2017-Personas.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 54553,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "SintaxisCargaSPSS_Microdatos/Microdato_Censo2017-Viviendas.sps",
+      "name": "Microdato_Censo2017-Viviendas.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 3604,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rsconnect/documents/censo_2017_personas.Rmd/rpubs.com/rpubs/Document.dcf",
+      "name": "Document.dcf",
+      "ext": ".dcf",
+      "language": "Other",
+      "size": 385,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rsconnect/documents/censo_2017_viviendas.Rmd/rpubs.com/rpubs/Document.dcf",
+      "name": "Document.dcf",
+      "ext": ".dcf",
+      "language": "Other",
+      "size": 385,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rsconnect/documents/censo_2017_hogares.Rmd/rpubs.com/rpubs/Document.dcf",
+      "name": "Document.dcf",
+      "ext": ".dcf",
+      "language": "Other",
+      "size": 387,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rsconnect/documents/censo_2017_hogares.Rmd/rpubs.com/rpubs/Publish Document.dcf",
+      "name": "Publish Document.dcf",
+      "ext": ".dcf",
+      "language": "Other",
+      "size": 395,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rsconnect/documents/segundoanalisis.Rmd/rpubs.com/rpubs/Document.dcf",
+      "name": "Document.dcf",
+      "ext": ".dcf",
+      "language": "Other",
+      "size": 387,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rsconnect/documents/segundoanalisis.Rmd/rpubs.com/rpubs/Publish Document.dcf",
+      "name": "Publish Document.dcf",
+      "ext": ".dcf",
+      "language": "Other",
+      "size": 365,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-provincias_15r.csv",
+      "name": "microdato_censo2017-provincias_15r.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 765,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-regiones.csv",
+      "name": "microdato_censo2017-regiones.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 329,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/Léame - CSV Microdatos Identificación Geográfica Censo 2017.pdf",
+      "name": "Léame - CSV Microdatos Identificación Geográfica Censo 2017.pdf",
+      "ext": ".pdf",
+      "language": "Other",
+      "size": 285984,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-geografia.csv",
+      "name": "microdato_censo2017-geografia.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 689785,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-provincias.csv",
+      "name": "microdato_censo2017-provincias.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 784,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-urbano.csv",
+      "name": "microdato_censo2017-urbano.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 202431,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-comunas_15r.csv",
+      "name": "microdato_censo2017-comunas_15r.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 5307,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-comunas.csv",
+      "name": "microdato_censo2017-comunas.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 5320,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-distritos.csv",
+      "name": "microdato_censo2017-distritos.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 51361,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-categorias.csv",
+      "name": "microdato_censo2017-categorias.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 256,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-regiones_15r.csv",
+      "name": "microdato_censo2017-regiones_15r.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 327,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv identificacion geografica/microdato_censo2017-areas.csv",
+      "name": "microdato_censo2017-areas.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 31,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_hogares/tabla_TIPO_HOGAR.xlsx",
+      "name": "tabla_TIPO_HOGAR.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 628396,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_hogares/tabla_TIPO_OPERATIVO.xlsx",
+      "name": "tabla_TIPO_OPERATIVO.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 363821,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura13.JPG",
+      "name": "Captura13.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 52607,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura11.JPG",
+      "name": "Captura11.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 56005,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura5.JPG",
+      "name": "Captura5.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 53622,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura3.JPG",
+      "name": "Captura3.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 53649,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura4.JPG",
+      "name": "Captura4.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 53447,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura23.JPG",
+      "name": "Captura23.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 54675,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura19.JPG",
+      "name": "Captura19.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 78721,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura12.JPG",
+      "name": "Captura12.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 53612,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura8.JPG",
+      "name": "Captura8.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 52093,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura10.JPG",
+      "name": "Captura10.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 54346,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura17.JPG",
+      "name": "Captura17.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 67715,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura15.JPG",
+      "name": "Captura15.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 53021,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura16.JPG",
+      "name": "Captura16.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 50503,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura.JPG",
+      "name": "Captura.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 51816,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura22.JPG",
+      "name": "Captura22.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 72385,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura21.JPG",
+      "name": "Captura21.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 93173,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura7.JPG",
+      "name": "Captura7.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 52874,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura9.JPG",
+      "name": "Captura9.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 53174,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura18.JPG",
+      "name": "Captura18.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 44879,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura20.JPG",
+      "name": "Captura20.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 49570,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura2.JPG",
+      "name": "Captura2.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 75324,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura14.JPG",
+      "name": "Captura14.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 65054,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "imagenescenso2017/Captura6.JPG",
+      "name": "Captura6.JPG",
+      "ext": ".jpg",
+      "language": "Other",
+      "size": 51273,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/Léame - CSV Microdatos Manzana- entidad Censo 2017.pdf",
+      "name": "Léame - CSV Microdatos Manzana- entidad Censo 2017.pdf",
+      "ext": ".pdf",
+      "language": "Other",
+      "size": 287019,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-provincias_15r.csv",
+      "name": "microdato_censo2017-provincias_15r.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 765,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/censo2017_manzanas (2).csv",
+      "name": "censo2017_manzanas (2).csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 31357120,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-regiones.csv",
+      "name": "microdato_censo2017-regiones.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 329,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-provincias.csv",
+      "name": "microdato_censo2017-provincias.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 784,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-geografia_manzanas.csv",
+      "name": "microdato_censo2017-geografia_manzanas.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 13375062,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-urbano.csv",
+      "name": "microdato_censo2017-urbano.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 202431,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-comunas_15r.csv",
+      "name": "microdato_censo2017-comunas_15r.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 5307,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-comunas.csv",
+      "name": "microdato_censo2017-comunas.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 5320,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-distritos.csv",
+      "name": "microdato_censo2017-distritos.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 51361,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-categorias.csv",
+      "name": "microdato_censo2017-categorias.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 256,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-regiones_15r.csv",
+      "name": "microdato_censo2017-regiones_15r.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 327,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv manzana/microdato_censo2017-areas.csv",
+      "name": "microdato_censo2017-areas.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 31,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/MI1AF8~1.SPS",
+      "name": "MI1AF8~1.SPS",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 348,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/Microdato_Censo2017-Regiones.sps",
+      "name": "Microdato_Censo2017-Regiones.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 332,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/Microdato_Censo2017-Comunas.sps",
+      "name": "Microdato_Censo2017-Comunas.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 330,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/MI9D28~1.SPS",
+      "name": "MI9D28~1.SPS",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 480,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/MI4114~1.SPS",
+      "name": "MI4114~1.SPS",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 342,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/Microdato_Censo2017-Urbano.sps",
+      "name": "Microdato_Censo2017-Urbano.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 461,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/Microdato_Censo2017-Areas.sps",
+      "name": "Microdato_Censo2017-Areas.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 322,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/MIF21B~1.SPS",
+      "name": "MIF21B~1.SPS",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 346,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/MICE63~1.SPS",
+      "name": "MICE63~1.SPS",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 586,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "identificacion_geografica/MI14F8~1.SPS",
+      "name": "MI14F8~1.SPS",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 358,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "microdatos/Microdato_Censo2017-Hogares.sps",
+      "name": "Microdato_Censo2017-Hogares.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 1344,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "microdatos/Microdato_Censo2017-Personas.sps",
+      "name": "Microdato_Censo2017-Personas.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 54553,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "microdatos/Microdato_Censo2017-Viviendas.sps",
+      "name": "Microdato_Censo2017-Viviendas.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 3604,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "manzana_entidad/Censo2017_Manzanas.sps",
+      "name": "Censo2017_Manzanas.sps",
+      "ext": ".sps",
+      "language": "Other",
+      "size": 1157,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": ".github/workflows/readme.yml",
+      "name": "readme.yml",
+      "ext": ".yml",
+      "language": "YAML",
+      "size": 223,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_P03A.xlsx",
+      "name": "tabla_P03A.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 637896,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_TIPO_HOGAR.xlsx",
+      "name": "tabla_TIPO_HOGAR.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 8079,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_P05.xlsx",
+      "name": "tabla_P05.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 512132,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_COMUNA_15R.xlsx",
+      "name": "tabla_COMUNA_15R.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 12228761,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_P04.xlsx",
+      "name": "tabla_P04.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 701242,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_CANT_PER.xlsx",
+      "name": "tabla_CANT_PER.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 12353491,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_PROVINCIA_15R.xlsx",
+      "name": "tabla_PROVINCIA_15R.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1966389,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_P02.xlsx",
+      "name": "tabla_P02.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 421392,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_P03B.xlsx",
+      "name": "tabla_P03B.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 654006,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_CANT_HOG.xlsx",
+      "name": "tabla_CANT_HOG.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1146384,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_REGION_15R.xlsx",
+      "name": "tabla_REGION_15R.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 666345,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_P01.xlsx",
+      "name": "tabla_P01.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 658116,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_viviendas/tabla_P03C.xlsx",
+      "name": "tabla_P03C.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 573303,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/etiquetas_vivienda_p04.csv",
+      "name": "etiquetas_vivienda_p04.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 119,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/Léame - CSV Microdatos Viviendas Censo 2017.pdf",
+      "name": "Léame - CSV Microdatos Viviendas Censo 2017.pdf",
+      "ext": ".pdf",
+      "language": "Other",
+      "size": 284566,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/etiquetas_vivienda_p03b.csv",
+      "name": "etiquetas_vivienda_p03b.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 382,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/etiquetas_vivienda_p01.csv",
+      "name": "etiquetas_vivienda_p01.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 386,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/etiquetas_vivienda_p03c.csv",
+      "name": "etiquetas_vivienda_p03c.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 244,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/etiquetas_vivienda_p02.csv",
+      "name": "etiquetas_vivienda_p02.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 165,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/microdato_censo2017-viviendas.rar",
+      "name": "microdato_censo2017-viviendas.rar",
+      "ext": ".rar",
+      "language": "Other",
+      "size": 29382671,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/etiquetas_vivienda_p05.csv",
+      "name": "etiquetas_vivienda_p05.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 128,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv viviendas/etiquetas_vivienda_p03a.csv",
+      "name": "etiquetas_vivienda_p03a.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 321,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv hogares/microdato_censo2017-hogares.rar",
+      "name": "microdato_censo2017-hogares.rar",
+      "ext": ".rar",
+      "language": "Other",
+      "size": 15312453,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv hogares/etiquetas_hogar_tipo_hogar.csv",
+      "name": "etiquetas_hogar_tipo_hogar.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 202,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv hogares/etiquetas_hogar_tipo_operativo.csv",
+      "name": "etiquetas_hogar_tipo_operativo.csv",
+      "ext": ".csv",
+      "language": "Other",
+      "size": 178,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "csv hogares/Léame - CSV Microdatos Hogares Censo 2017.pdf",
+      "name": "Léame - CSV Microdatos Hogares Censo 2017.pdf",
+      "ext": ".pdf",
+      "language": "Other",
+      "size": 284980,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P19.xlsx",
+      "name": "tabla_P19.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1310266,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P21M.xlsx",
+      "name": "tabla_P21M.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 879495,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P11COMUNA.xlsx",
+      "name": "tabla_P11COMUNA.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 13505198,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P17.xlsx",
+      "name": "tabla_P17.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 790686,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P15.xlsx",
+      "name": "tabla_P15.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1110336,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P21A.xlsx",
+      "name": "tabla_P21A.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 3894937,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_ESCOLARIDAD.xlsx",
+      "name": "tabla_ESCOLARIDAD.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1437068,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P12.xlsx",
+      "name": "tabla_P12.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 649866,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P11PAIS.xlsx",
+      "name": "tabla_P11PAIS.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 2969805,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P13.xlsx",
+      "name": "tabla_P13.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 429110,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P12PAIS_GRUPO.xlsx",
+      "name": "tabla_P12PAIS_GRUPO.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 954750,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P18.xlsx",
+      "name": "tabla_P18.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1484854,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P09.xlsx",
+      "name": "tabla_P09.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 4660055,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_COMUNA_15R.xlsx",
+      "name": "tabla_COMUNA_15R.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 11812721,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P10.xlsx",
+      "name": "tabla_P10.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 465215,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P16A_OTRO.xlsx",
+      "name": "tabla_P16A_OTRO.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 779215,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P07.xlsx",
+      "name": "tabla_P07.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1219857,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P16A.xlsx",
+      "name": "tabla_P16A.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 757088,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P16A_GRUPO.xlsx",
+      "name": "tabla_P16A_GRUPO.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 755599,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P20.xlsx",
+      "name": "tabla_P20.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1272578,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P12A_TRAMO.xlsx",
+      "name": "tabla_P12A_TRAMO.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 483435,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_PROVINCIA_15R.xlsx",
+      "name": "tabla_PROVINCIA_15R.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 1905046,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P10PAIS_GRUPO.xlsx",
+      "name": "tabla_P10PAIS_GRUPO.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 856684,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P14.xlsx",
+      "name": "tabla_P14.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 844758,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P08.xlsx",
+      "name": "tabla_P08.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 295207,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P10PAIS.xlsx",
+      "name": "tabla_P10PAIS.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 2925863,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P12A_LLEGADA.xlsx",
+      "name": "tabla_P12A_LLEGADA.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 2601327,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P11.xlsx",
+      "name": "tabla_P11.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 706400,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P10COMUNA.xlsx",
+      "name": "tabla_P10COMUNA.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 12883029,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P12COMUNA .xlsx",
+      "name": "tabla_P12COMUNA .xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 14239368,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_REGION_15R.xlsx",
+      "name": "tabla_REGION_15R.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 644794,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P12PAIS.xlsx",
+      "name": "tabla_P12PAIS.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 2803549,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P16.xlsx",
+      "name": "tabla_P16.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 357383,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P11PAIS_GRUPO.xlsx",
+      "name": "tabla_P11PAIS_GRUPO.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 973916,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "tablas_2017_personas/tabla_P15A.xlsx",
+      "name": "tabla_P15A.xlsx",
+      "ext": ".xlsx",
+      "language": "Other",
+      "size": 426979,
+      "text": false,
+      "important": false
+    }
+  ],
+  "structure": {
+    "censo_2017_personas.Rmd": 1,
+    "constructo_codigo.JPG": 1,
+    "censo.Rmd": 1,
+    "tabla_TIPO_HOGAR.xlsx": 1,
+    "censo_2017_hogares.html": 1,
+    "tabla_P17.xlsx": 1,
+    ".gitignore": 1,
+    "tabla_TIPO_OPERATIVO_df.txt": 1,
+    "primer-analisis.Rmd": 1,
+    "x_sub_1000.rds": 1,
+    "x_003.xlsx": 1,
+    "sintaxiscargaspss_identificacióngeográfica.rar": 1,
+    "tabla.txt": 1,
+    "lectura_etiquetas.Rmd": 1,
+    "censo_2017_viviendas.html": 1,
+    "primer analisis.Rmd": 1,
+    "tabla_TIPO_OPERATIVO.xlsx": 1,
+    "README.md": 1,
+    "censo_2017_viviendas.Rmd": 1,
+    "censo_2017_personas.html": 1,
+    "tabla.xlsx": 1,
+    "casen_2017_c.rds": 1,
+    "sintaxiscargaspss_manzanaentidad.rar": 1,
+    "censo_2017_hogares.Rmd": 1,
+    "lecturasspss.JPG": 1,
+    "Censo_2017_chile.jpg": 1,
+    "segundoanalisis.Rmd": 1,
+    "segundoanalisis.html": 1,
+    "censo.html": 1,
+    "SintaxisCargaSPSS_Microdatos": 3,
+    "rsconnect": 6,
+    "csv identificacion geografica": 12,
+    "tablas_2017_hogares": 2,
+    "imagenescenso2017": 23,
+    "csv manzana": 13,
+    "identificacion_geografica": 10,
+    "microdatos": 3,
+    "manzana_entidad": 1,
+    ".github": 1,
+    "tablas_2017_viviendas": 13,
+    "csv viviendas": 9,
+    "csv hogares": 4,
+    "tablas_2017_personas": 35
+  },
+  "important_files": [
+    "README.md",
+    ".github/workflows/readme.yml"
+  ],
+  "technologies": {},
+  "dependencies": {
+    "npm": [],
+    "python": []
+  },
+  "environment_variables": [],
+  "api": [],
+  "database_tables": [],
+  "capability_signals": {},
+  "analysis": {},
+  "existing_readme": {
+    "exists": true,
+    "summary": [
+      "# rds_censo"
+    ]
+  }
+}
